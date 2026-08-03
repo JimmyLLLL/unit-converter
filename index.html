@@ -380,21 +380,24 @@ localStorage.setItem('bm_dismissed','1');
 (function(){
 var lang=(navigator.language||navigator.userLanguage||'en').toLowerCase();
 if(!lang.startsWith('zh'))return;
-var ZH={"About":"关于","Privacy":"隐私","Contact":"联系","Home":"首页","Generate":"生成","Calculate":"计算","Convert":"换算","Download":"下载","Copy":"复制","Clear":"清空","Reset":"重置","Upload":"上传","Start":"开始","Stop":"停止","Search":"搜索","Views":"浏览","Visitors":"访客","More":"更多","Free online tools":"免费在线工具","Result":"结果","Size":"尺寸","Color":"颜色","Width":"宽度","Height":"高度","Format":"格式","Quality":"质量","Options":"选项","Settings":"设置","Loading...":"加载中…","Processing...":"处理中…","Click to upload":"点击上传","or drag & drop":"或拖拽到此处","No results found":"未找到结果","Try again":"重试","How to Play":"玩法说明","How to Use":"使用方法","FAQ":"常见问题","Free":"免费","Private":"隐私","No signup":"无需注册","No download":"无需下载","No upload":"不上传","Works on mobile":"手机可用","100% Free":"完全免费","Related Tools":"相关工具","Unit Converter":"单位换算","Length":"长度","Weight":"重量","Temperature":"温度","Area":"面积","Volume":"体积","Speed":"速度","From":"从","To":"到","Free unit converter":"免费单位换算器","Convert length, weight, temperature, and more.":"长度、重量、温度等换算。","Convert length, weight, temperature, and more":"长度、重量、温度等换算","Convert length, weight, temp, area, volume, speed":"长度、重量、温度、面积、体积、速度换算"};
+var ZH={"About":"关于","Privacy":"隐私","Contact":"联系","👁️ Views":"👁️ 浏览","Related Tools:":"相关工具：","🏠 Home":"🏠 首页","👤 Visitors":"👤 访客","Home":"首页","More:":"更多：","Age Calculator":"年龄计算器","Pixel Art":"像素画","Word Counter":"字数统计","AI Avatar Generator":"AI 头像生成器","Minesweeper":"扫雷","Frequently Asked Questions":"常见问题","Linux Commands":"Linux 命令","Background Remover":"背景去除","ASCII Art":"ASCII 艺术字","Percentage Calculator":"百分比计算器","BMI Calculator":"BMI 计算器","Password Generator":"密码生成器","2048 Game":"2048 游戏","Countdown Timer":"倒计时","Typing Test":"打字测试","Unit Converter":"单位换算","Wheel Spinner":"转盘","Stopwatch":"秒表","How It Works":"工作原理","Image Resizer":"图片缩放","Color Tool":"取色工具","Use Cases":"使用场景","QR Code Generator":"二维码生成器","Text to Speech":"文字转语音","Mortgage Calculator":"房贷计算器","Play":"播放","Does it work on mobile?":"手机上能用吗？","Snake Game":"贪吃蛇","· More:":"· 更多：","Features":"功能特点","Generate":"生成","AI Avatar":"AI 头像","AI Face Swap":"AI 换脸","📋 Copy":"📋 复制","Is it free?":"免费吗？","Win98 Simulator":"Win98 模拟器","🔗 Related Tools":"🔗 相关工具","JimmyWithFiona — Home":"JimmyWithFiona — 首页","Brick Breaker Game":"打砖块","FunTests — Quizzes":"趣味测试","Convert":"换算","Brick Breaker":"打砖块","⭐ Bookmark this tool":"⭐ 收藏此工具","Quick access for next time — press Ctrl+D":"下次快速访问 — 按 Ctrl+D","Got it":"知道了","Back to top":"回到顶部","📐 Unit Converter":"📐 单位换算","Convert length, weight, temperature, area, volume, and speed.":"换算长度、重量、温度、面积、体积和速度。","Category":"类别","Length":"长度","Weight":"重量","Temperature":"温度","Area":"面积","Volume":"体积","Speed":"速度","From":"从","Meter (m)":"米 (m)","Kilometer (km)":"千米 (km)","Centimeter (cm)":"厘米 (cm)","Millimeter (mm)":"毫米 (mm)","Mile (mi)":"英里 (mi)","Yard (yd)":"码 (yd)","Foot (ft)":"英尺 (ft)","Inch (in)":"英寸 (in)","Nautical Mile (nmi)":"海里 (nmi)","To":"到","⇅ Swap":"⇅ 交换","Result:":"结果：","QR Generator":"二维码生成器","Unit Conversion Guide":"单位换算指南","This free unit converter supports all common measurement categories. Whether you need to convert meters to feet, kilograms to pounds, Celsius to Fahrenheit, or any other unit, this tool gives you instant, accurate results.":"这款免费单位换算工具支持所有常用测量类别。无论你需要将米换算为英尺、千克换算为磅、摄氏度换算为华氏度，还是任何其他单位，此工具都能即时给出准确结果。","Supported Categories":"支持的类别","— meters, kilometers, centimeters, miles, yards, feet, inches, nautical miles":"— 米、千米、厘米、英里、码、英尺、英寸、海里","— kilograms, grams, milligrams, metric tons, pounds, ounces, stones":"— 千克、克、毫克、公吨、磅、盎司、英石","— Celsius, Fahrenheit, Kelvin":"— 摄氏度、华氏度、开尔文","— square meters, square kilometers, hectares, acres, square feet, square miles":"— 平方米、平方千米、公顷、英亩、平方英尺、平方英里","— liters, milliliters, cubic meters, gallons, quarts, pints, cups, fluid ounces":"— 升、毫升、立方米、加仑、夸脱、品脱、杯、液量盎司","— meters per second, kilometers per hour, miles per hour, knots":"— 米每秒、千米每小时、英里每小时、节","What units can I convert?":"可以换算哪些单位？","— Length (meters, feet, miles, kilometers), weight (kilograms, pounds, ounces), temperature (Celsius, Fahrenheit, Kelvin), area (acres, hectares, square feet), volume (liters, gallons, cups), and speed (mph, km/h, m/s).":"— 长度（米、英尺、英里、千米）、重量（千克、磅、盎司）、温度（摄氏度、华氏度、开尔文）、面积（英亩、公顷、平方英尺）、体积（升、加仑、杯）和速度（mph、km/h、m/s）。","Does it support metric and imperial?":"支持公制和英制吗？","— Yes, the converter supports both metric and imperial units for all categories.":"— 支持，转换器对所有类别都支持公制和英制单位。","Is the conversion accurate?":"换算准确吗？","— Yes, all conversions use standard conversion factors and are calculated instantly in your browser.":"— 准确，所有换算都使用标准换算系数，并在浏览器中即时计算。","Unit Converter © 2026 · Free Unit Converter":"单位换算 © 2026 · 免费单位换算","Currency Converter":"货币换算"};
 function walk(node){
 if(node.nodeType===3){
-var t=node.textContent;
-for(var en in ZH){
-if(t.indexOf(en)>=0){
-node.textContent=t.replace(en,ZH[en]);
-}
-}
+var t=node.textContent,k=t.trim();
+if(k&&ZH[k]){node.textContent=t.replace(k,ZH[k])}
 }else if(node.nodeType===1&&node.tagName!=='SCRIPT'&&node.tagName!=='STYLE'&&node.tagName!=='NOSCRIPT'){
 for(var i=0;i<node.childNodes.length;i++){walk(node.childNodes[i])}
 }
 }
 walk(document.body);
 document.documentElement.lang='zh-CN';
+var mo=new MutationObserver(function(muts){
+muts.forEach(function(m){
+if(m.type==='childList'){m.addedNodes.forEach(function(n){walk(n)})}
+else if(m.type==='characterData'){walk(m.target)}
+});
+});
+mo.observe(document.body,{childList:true,subtree:true,characterData:true});
 })();
 </script>
 <!-- /I18N-FULL -->
